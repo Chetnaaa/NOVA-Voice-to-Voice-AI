@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NOVA · Voice studio</title>
+<link rel="stylesheet" href="style.css">
+<header><b>✳ &nbsp; N O V A</b><span id="mode">PERSONAL ASSISTANT</span></header>
+<main><section><small>01 &nbsp; / &nbsp; VOICE STUDIO</small><h1>Talk to Nova.</h1>
+<div class="orb"><canvas width="310" height="120"></canvas></div>
+<p id="status" role="status">Start a session to talk or type</p>
+<div><button id="start">▶ &nbsp; Start session</button> <button id="stop" disabled>Interrupt</button></div>
+<p><select id="lang" aria-label="Language"><option value="en">English · IN</option><option value="hi">हिन्दी</option><option value="mix">Hinglish</option></select> <button id="mic" disabled>Use mic</button></p>
+<details><summary>Access code</summary><input type="password" id="code" placeholder="Optional server code"></details></section>
+<article><small>02 &nbsp; / &nbsp; TRANSCRIPT</small><div id="log" role="log"><h2>What’s on your mind?</h2><p>Try asking about your morning routine, interview prep or the time in India.</p></div>
+<form><input id="q" placeholder="Type a demo question…" maxlength="500" required disabled><button id="send" disabled>Send</button></form>
+<footer id="note">Demo speech recognition may use your browser’s cloud service. Live audio goes to Google. Use sample data only.</footer></article></main>
+<script src="app.js"></script></html>
